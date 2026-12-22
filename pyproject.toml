@@ -1,0 +1,13 @@
+[project]
+name="jagadish-system-design-websockets-data-lab"
+version="0.1.0"
+description="System Design Part 1 - Polling, WebSockets, Pub/Sub, Webhooks, SQL vs NoSQL"
+requires-python=">=3.10"
+dependencies=[]
+
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where=["src"]
